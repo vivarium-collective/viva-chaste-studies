@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.pyc
+.pytest_cache/
+demo/*.png
+output/
+*.nc
+.idea/
+_chaste_runs/
+
+
+# Added by pbg-superpowers in-place scaffolder
+.pbg/*
+!.pbg/schemas/
+!.pbg/hpc.env.example
+investigations/*/runs.db
+investigations/*/viz/
+investigations/*/.run.lock
+workspace/reports/assets/*
+!workspace/reports/assets/.keep
+.superpowers/brainstorm/
+
+# scratch
+_chaste_pull.log
+
+# vivarium-workbench run + report build artifacts
+workspace/investigations/*/studies/*/runs.db
+workspace/investigations/*/studies/*/sims/
+workspace/investigations/*/studies/*/out/
+reports/published/
+.codex/
