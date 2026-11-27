@@ -1,5 +1,7 @@
 # viva-chaste-studies
 
+[![read-only workbench](https://img.shields.io/badge/read--only_workbench-live-2ea44f)](https://vivarium-collective.github.io/viva-chaste-studies/workbench/)
+
 Studies and investigations built on [viva-chaste](https://github.com/vivarium-collective/viva-chaste)
 (the Chaste cell-based engine). The simulator is the standalone **engine-provider**
 package `pbg_chaste`, which lives in the viva-chaste repo; this workspace holds only
